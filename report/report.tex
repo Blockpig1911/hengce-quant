@@ -49,7 +49,7 @@
 \vspace{1.0cm}
 
 \begin{center}
-{\small 系统地址：\url{https://blockpig1911-hengce-quant-app-tdqfaq.streamlit.app}}
+{\small 系统地址：\url{https://hengce-quant.onrender.com}}
 \end{center}
 \vfill
 {\large 2026 年 11 月\par}
@@ -57,7 +57,7 @@
 
 \begin{abstract}
 \noindent
-本文设计并实现了一个面向 A 股市场的量化研究与盯盘平台 Blockpig。平台以公开数据为基础，构建全 A 股实时快照、主要成分股历史行情、季度财务指标、申万行业指数与财经新闻五类数据，形成统一的数据与指标层。方法上采用赔率与胜率分离的评分框架，把估值位置、趋势强度、动量与波动纳入同一评分体系，并将 Fama--French 三因子、五因子与中国四因子模型放入同一检验环境。平台还提供自定义因子权重回测、行业轮动、组合配置、压力测试、新闻情绪指标以及手动开启的实时盯盘与模拟交易。实证区间为 2019 年至 2026 年，结果显示小市值因子收益显著，价值、盈利与低投资因子在该样本期失效；行业动量轮动与 Blockpig 组合取得较高的风险调整收益。系统已部署到云端，访问地址为 \url{https://blockpig1911-hengce-quant-app-tdqfaq.streamlit.app}。
+本文设计并实现了一个面向 A 股市场的量化研究与盯盘平台 Blockpig。平台以公开数据为基础，构建全 A 股实时快照、主要成分股历史行情、季度财务指标、申万行业指数与财经新闻五类数据，形成统一的数据与指标层。方法上采用赔率与胜率分离的评分框架，把估值位置、趋势强度、动量与波动纳入同一评分体系，并将 Fama--French 三因子、五因子与中国四因子模型放入同一检验环境。平台还提供自定义因子权重回测、行业轮动、组合配置、压力测试、新闻情绪指标以及手动开启的实时盯盘与模拟交易。实证区间为 2019 年至 2026 年，结果显示小市值因子收益显著，价值、盈利与低投资因子在该样本期失效；行业动量轮动与 Blockpig 组合取得较高的风险调整收益。系统已部署到云端，访问地址为 \url{https://hengce-quant.onrender.com}。
 
 \vspace{0.5cm}
 \noindent\textbf{关键词：} A 股；因子模型；行业轮动；组合配置；新闻情绪；模拟交易
@@ -401,7 +401,7 @@ Blockpig 组合 & 7.2\% & 10.8\% & 0.67 & -19.5\% \\
 
 \section{部署与复现}
 
-平台代码托管于 \url{https://github.com/Blockpig1911/hengce-quant}，公开访问地址为 \url{https://blockpig1911-hengce-quant-app-tdqfaq.streamlit.app}。本地运行命令如下：
+平台代码托管于 \url{https://github.com/Blockpig1911/hengce-quant}，公开访问地址为 \url{https://hengce-quant.onrender.com}。本地运行命令如下：
 
 \begin{verbatim}
 pip install -r requirements.txt
