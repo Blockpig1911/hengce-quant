@@ -96,7 +96,8 @@ def main():
     corr.index.name = "资产"
     save(corr, "asset_correlation", index=True)
     reg = allocation.regime_asset_performance()
-    save(reg.reset_index(drop=True), "regime_performance")
+    reg.index.name = "regime"
+    save(reg, "regime_performance", index=True)
 
     print("[5/7] commodity")
     ct = commodities.commodity_table()
